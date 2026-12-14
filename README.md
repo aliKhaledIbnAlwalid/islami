@@ -36,3 +36,7 @@ assets/files/  Quran and Hadith text
 flutter pub get
 flutter run
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
