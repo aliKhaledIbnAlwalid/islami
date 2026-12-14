@@ -1,16 +1,38 @@
-# islami
+# Islami
 
-A new Flutter project.
+An Islamic app built with Flutter: Quran, Hadith, Quran radio and a tasbeeh counter, in Arabic and English, with light and dark themes.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- **Quran** - browse suras by name and read the full text from local files, no connection needed
+- **Hadith** - a collection of hadith with a reading screen for each
+- **Quran radio** - stream reciters
+- **Tasbeeh** - a counter for dhikr
+- **Arabic and English** with RTL support, switchable while the app runs
+- **Light and dark themes**, remembered between sessions
 
-A few resources to get you started if this is your first Flutter project:
+## Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Provider · shared_preferences · flutter_localizations
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project structure
+
+```
+lib/
+  home/
+    Quran/     sura list, sura details, sura names
+    Hadeth/    hadith list and reading screen
+    Radio/     streaming radio
+    Tasbeh/    dhikr counter
+  providers/   theme and app config state
+  Setteings/   theme and language bottom sheets
+  l10n/        app_ar.arb, app_en.arb
+assets/files/  Quran and Hadith text
+```
+
+## Run
+
+```bash
+flutter pub get
+flutter run
+```
